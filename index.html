@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section id="landing">
+    <div class="landing-content">
+      <h1>🎥 Movie Explorer</h1>
+      <p>Find details about your favorite movies instantly.</p>
+      <button id="start-btn">Start Searching</button>
+    </div>
+  </section>
+  <section id="search-section" class="hidden">
+    <header>
+      <h1>Search Movies</h1>
+      <form id="search-form">
+        <input type="text" id="search-input" placeholder="Enter movie title..." required />
+        <button type="submit">Search</button>
+      </form>
+    </header>
+    <div id="movie-list"></div>
+  </section>
+  <section id="details-section" class="hidden">
+    <button id="back-btn">← Back to Results</button>
+    <div id="movie-details"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

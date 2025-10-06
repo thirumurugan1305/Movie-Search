@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #0b0b0b;
+  color: white;
+  min-height: 100vh;
+}
+
+#landing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #1e1e1e, #000);
+  text-align: center;
+}
+
+.landing-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.landing-content p {
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-bottom: 2rem;
+}
+
+#start-btn {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#start-btn:hover {
+  background-color: #b0060e;
+}
+
+.hidden {
+  display: none;
+}
+
+#search-section {
+  padding: 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+#search-form {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+#search-input {
+  width: 300px;
+  padding: 0.5rem;
+  border-radius: 4px 0 0 4px;
+  border: none;
+  font-size: 1rem;
+}
+
+#search-form button {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.movie {
+  background-color: #1c1c1c;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.movie:hover {
+  transform: scale(1.05);
+}
+.movie img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+.movie h3 {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+.movie p {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+#details-section {
+  padding: 2rem;
+}
+#back-btn {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+#movie-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+}
+#movie-details img {
+  width: 300px;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+#movie-details h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+#movie-details p {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
